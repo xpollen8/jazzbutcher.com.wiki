@@ -1,8 +1,16 @@
 # The Purdue Years
 
-While David Whittemore was an employee of Purdue University after his graduation, he ran the Jazz Butcher electronic mailing list. This mailing list was started in 1989 and ran until 2003 - when fighting SPAM became overwhelming.
+After graduating from Purdue University, David Whittemore remained on as an employee. With the position came the valuable connectivity to The Internet.
+
+Whenever the JBC came to The States, Whittemore would take time off to follow them around, acting as ad-hoc photographer, taper of shows, and trying not to get in the way too much.
+
+## Mailing List 
+
+Whittemore set up and ran the Jazz Butcher electronic mailing list between 1989 and  2003 - until the SPAM became overwhelming.
 
 The mailing list was home to many of the familiar names participating in online JBC conversations to this day.
+
+## World WIde Web
 
 March 20th, 1994.
 
@@ -10,9 +18,9 @@ That's, to our best estimate, when a youngish programmer sitting in an office at
 
 And so, absent any proper framework with which to develop a website, David Whittemore - like all other "webmasters" at that time - had to cobble together _some_ technology that would spit out HTML to browsers.
 
-David's invention to do this was called [HTDB](http://htdb.org).  It was somewhat akin to the PHP language, which was also starting development about this time.  PHP was shared with the world and became a de-facto standard.  HTDB was not, and it remained a "toy language" - used only by Whittemore and a few friends.
+David's invention to do this was called [HTDB](http://htdb.org).  It was somewhat akin to the PHP language, which was also starting development about this time.  PHP was shared with the world and became a de-facto standard.  HTDB was not, and it remained a "toy language" - used only by its creator and a few friends.
 
-The Jazz Butcher website was hosted at a ridiculous purde sub-domain URL, and consisted of mailing list information and other tidbits that David had collected to that point.  David was also in postal mail contact with Pat at that time, and his shared letters were a highlight of the site.
+The Jazz Butcher website was hosted at a ridiculous purdue.edu sub-domain URL, and consisted of mailing list information and other tidbits that David had collected to that point.  He was also in postal mail contact with Pat at that time, and those shared letters were a highlight of the site.
 
 Things hummed on for a few years in this mode.
 
@@ -34,7 +42,7 @@ McBride picked up the registeration bills (thanks!)  until the domain was transf
 
 HTDB *still* is used to spit out the JBC website, but there are better ways these days to create websites.
 
-Whittemore is working towards ways to "free the data".
+Whittemore wants to "free the data".
 
 Media will be eventually moved to archive.org, website content will be in structured JSON.
 
