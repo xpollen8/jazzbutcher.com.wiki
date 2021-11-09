@@ -1,3 +1,9 @@
-Welcome to the jazzbutcher.com wiki!
+# Welcome to the jazzbutcher.com wiki!
 
-Please [see the Roadmap](https://github.com/xpollen8/jazzbutcher.com/wiki/Roadmap)
+So far, we've got:
+
+[The JBC website History](https://github.com/xpollen8/jazzbutcher.com/wiki/History)
+
+and
+
+[The Future Roadmap](https://github.com/xpollen8/jazzbutcher.com/wiki/Roadmap)
