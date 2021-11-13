@@ -14,7 +14,7 @@ The mailing list was home to many of the familiar names participating in online 
 
 March 20th, 1994.
 
-That's, to our best estimate, when a youngish programmer sitting in an office at Purdue University realized that the new "World Wide Web" thing he'd been playing with for a few months was something that was *made*, not just consumed.
+That's, to our best estimate, when this youngish programmer sitting in an office at Purdue University realized that the new "World Wide Web" thing he'd been playing with for a few months was something that was *made*, not just consumed.
 
 And so, absent any proper framework with which to develop a website, David Whittemore - like all other "webmasters" at that time - had to cobble together _some_ technology that would spit out HTML to browsers.
 
