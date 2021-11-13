@@ -22,6 +22,8 @@ David's invention to do this was called [HTDB](http://htdb.org).  Itching the sa
 
 The original Jazz Butcher website was hosted at a ridiculous purdue.edu sub-domain URL, and consisted of mailing list information and other tidbits that David and others had collected to that point.  He was also in postal mail contact with Pat at that time, and those shared letters were a highlight of the site.
 
+The Jazz Butcher website was one of the first 1,000 _in the world_.
+
 Things hummed on for a few years in this mode.
 
 *Black Eg*... *Creation*... *Sumosonic*... *Wilson*... *The (not so) Final Gig*...
