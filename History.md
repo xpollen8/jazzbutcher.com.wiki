@@ -18,9 +18,9 @@ That's, to our best estimate, when this youngish programmer sitting in an office
 
 And so, absent any proper framework with which to develop a website, David Whittemore - like all other "webmasters" at that time - had to cobble together _some_ technology that would spit out HTML to browsers.
 
-David's invention to do this was called [HTDB](http://htdb.org).  It was somewhat akin to the PHP language, which was also starting development about this time.  PHP was shared with the world and became a de-facto standard.  HTDB was not, and it remained a "toy language" - used only by its creator and a few friends.
+David's invention to do this was called [HTDB](http://htdb.org).  Itching the same need as the PHP language, which was also starting development about this time, PHP was shared with the world and became a de-facto standard.  HTDB was not, and it remained a "toy language" - used only by its creator and a few friends.
 
-The Jazz Butcher website was hosted at a ridiculous purdue.edu sub-domain URL, and consisted of mailing list information and other tidbits that David had collected to that point.  He was also in postal mail contact with Pat at that time, and those shared letters were a highlight of the site.
+The original Jazz Butcher website was hosted at a ridiculous purdue.edu sub-domain URL, and consisted of mailing list information and other tidbits that David and others had collected to that point.  He was also in postal mail contact with Pat at that time, and those shared letters were a highlight of the site.
 
 Things hummed on for a few years in this mode.
 
@@ -28,9 +28,9 @@ Things hummed on for a few years in this mode.
 
 # The California Years
 
-In approximately 1999, Gary McBride shocked sensibilities by registering the "jazzbutcher.com" domain. Thankfully, this was done in an effort to prevent it from becoming pray to domain squatters.
+In approximately 1999, Gary McBride shocked sensibilities by registering the "jazzbutcher.com" domain. Thankfully, this was done in an effort to prevent it from falling to domain squatters.
 
-With the new (named) home, the JBC archives evolved to be a place where gigs were announced, documented, commented-upon.
+With the new (named) home, the JBC archives evolved to be a place where gigs were announced, documented, commented-upon. Fans provided phots and recordings. People commented and Pat replied.
 
 *Myspace*... *Face\*\*\*/Meta*...
 
