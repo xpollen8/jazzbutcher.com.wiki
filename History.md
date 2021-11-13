@@ -10,7 +10,7 @@ Whittemore set up and ran the Jazz Butcher electronic mailing list between 1989 
 
 The mailing list was home to many of the familiar names participating in online JBC conversations to this day.
 
-## World WIde Web
+## World Wide Web
 
 March 20th, 1994.
 
