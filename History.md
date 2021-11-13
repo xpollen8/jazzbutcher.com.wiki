@@ -46,4 +46,4 @@ Whittemore wants to "free the data".
 
 Media will be eventually moved to archive.org, website content will be in structured JSON.
 
-Breaking things down to those pieces will free the data.
+Breaking things down to those pieces will allow the JBC archives to be freely shared and remixed by future conspirators.
