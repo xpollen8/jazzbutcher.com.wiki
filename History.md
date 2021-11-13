@@ -1,12 +1,12 @@
 # The Purdue Years
 
-After graduating from Purdue University, David Whittemore remained on as an employee. With the position came the valuable connectivity to The Internet.
+After graduating from Purdue University 1988), David Whittemore remained as an employee. With his position came the valuable connectivity to The Internet.
 
-Whenever the JBC came to The States, Whittemore would take time off to follow them around, acting as ad-hoc photographer, taper of shows, and trying not to get in the way too much.
+Whenever the JBC came to The States, Whittemore would take time off to follow parts of their tours, acting as ad-hoc photographer, taper of shows, and trying not to get underfoot.
 
 ## Mailing List 
 
-Whittemore set up and ran the Jazz Butcher electronic mailing list between 1989 and  2003 - until the SPAM became overwhelming.
+Whittemore set up and ran the Jazz Butcher electronic mailing list between 1989 and 2003 - until the SPAM became overwhelming.
 
 The mailing list was home to many of the familiar names participating in online JBC conversations to this day.
 
