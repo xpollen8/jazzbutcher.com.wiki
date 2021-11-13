@@ -1,6 +1,6 @@
 # The Purdue Years
 
-After graduating from Purdue University (1988), David Whittemore remained as an employee. With his position came the valuable connectivity to The Internet.
+After graduating from Purdue University (1988), David Whittemore remained as an employee. With his position came valuable connectivity to The Internet.
 
 Whenever the JBC came to The States, Whittemore would take time off to follow parts of their tours, acting as ad-hoc photographer, taper of shows, and trying not to get underfoot.
 
