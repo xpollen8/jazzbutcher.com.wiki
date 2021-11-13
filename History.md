@@ -30,7 +30,7 @@ Things hummed on for a few years in this mode.
 
 In approximately 1999, Gary McBride shocked sensibilities by registering the "jazzbutcher.com" domain. Thankfully, this was done in an effort to prevent it from falling to domain squatters.
 
-With the new (named) home, the JBC archives evolved to be a place where gigs were announced, documented, commented-upon. Fans provided phots and recordings. People commented and Pat replied.
+With the new (named) home, the JBC archives evolved to be a place where gigs were announced, documented, commented-upon. Fans contributed photos, stories and recordings. People commented and Pat replied.
 
 *Myspace*... *Face\*\*\*/Meta*...
 
