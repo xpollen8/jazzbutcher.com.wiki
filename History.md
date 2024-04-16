@@ -18,7 +18,7 @@ That's, to our best estimate, when this youngish programmer sitting in an office
 
 And so, absent any proper framework with which to develop a website, David Whittemore - like all other "webmasters" at that time - had to cobble together _some_ technology that would spit out HTML to browsers.
 
-David's invention to do this was called [HTDB](http://htdb.org).  Itching the same need as the PHP language, which was also starting development about this time, PHP was shared with the world and became a de-facto standard.  HTDB was not, and it remained a "toy language" - used only by its creator and a few friends.
+David's invention to do this was called [HTDB](http://htdb.org).  Scratching the same need as the PHP language, which was also starting development about this time, PHP was shared with the world and became a de-facto standard.  HTDB was not, and it remained a "toy language" - used only by its creator and a few friends.
 
 The original Jazz Butcher website was hosted at a ridiculous purdue.edu sub-domain URL, and consisted of mailing list information and other tidbits that David and others had collected to that point.  He was also in postal mail contact with Pat at that time, and those shared letters were a highlight of the site.
 
@@ -26,9 +26,11 @@ The Jazz Butcher website was one of the first 1,000 _in the world_.
 
 Things hummed on for a few years in this mode.
 
-*Black Eg*... *Creation*... *Sumosonic*... *Wilson*... *The (not so) Final Gig*...
+*Creation*... *Black Eg*...  *Sumosonic*... *Wilson*... *The (not so) Final Gig*...
 
 # The California Years
+
+For a short while, the Jazz Butcher website content was hosted in a section of Whittemore's "adjective.com" domain.
 
 In approximately 1999, Gary McBride shocked sensibilities by registering the "jazzbutcher.com" domain. Thankfully, this was done in an effort to prevent it from falling to domain squatters.
 
@@ -42,7 +44,7 @@ McBride picked up the registeration bills (thanks!)  until the domain was transf
 
 # Now
 
-HTDB *still* is used to spit out the JBC website, but there are better ways these days to create websites.
+<strike>HTDB *still* is used to spit out the JBC website, but there are better ways these days to create websites.</strike>
 
 Whittemore wants to "free the data".
 
