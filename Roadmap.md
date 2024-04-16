@@ -11,8 +11,8 @@ There are distinct _types_ of data:
 Broadly stated, here are the goals for this information:
 
 * Media - Currently Amazon S3 bucket.  Longterm, should be stored on archive.org
-* Data - All data should be deliverable, upon demand, as structured JSON.
+* Data - All data should be deliverable, upon demand, as structured JSON (or markdown, or similar).
 
-There are proofs-of-concept at providing some database-backed Data via APIs, but the current website does not use these APIs.
+There are proofs-of-concept at providing some database-backed Data via APIs.  These data endpoints are currently only used internally by the V2 website, and are not yet formally available to the public.
 
-Conceivably, a website re-write could be accomplished once all data is available via APIs.
+A website re-write could be accomplished once all data is available via APIs.
